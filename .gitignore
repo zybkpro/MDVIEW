@@ -1,6 +1,11 @@
 node_modules/
 out/
 dist/
+dist-win*/
+dist-portable/
+release/
+安装包/
+.tmp-pkgs/
 .workbuddy/
 *.log
 .DS_Store

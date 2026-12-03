@@ -1,0 +1,35 @@
+appId: com.zhouqm.mdview
+productName: MDView
+copyright: Copyright © 2026 zhouqm
+
+directories:
+  output: dist-portable
+  buildResources: build
+
+files:
+  - out/**/*
+  - package.json
+
+win:
+  # 不签名（避免需要符号链接权限的 winCodeSign 工具）
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+
+nsis:
+  artifactName: MDView-Setup-${version}.${ext}
+  language: 2052
+  perMachine: false
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: MDView
+
+portable:
+  artifactName: MDView-Portable-${version}.${ext}
