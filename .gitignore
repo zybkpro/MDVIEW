@@ -1,6 +1,7 @@
 node_modules/
 out/
 dist/
+docs/
 dist-win*/
 dist-portable/
 release/
