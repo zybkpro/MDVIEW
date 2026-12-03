@@ -10,7 +10,21 @@ files:
   - out/**/*
   - package.json
 
+mac:
+  icon: build/icon.icns
+  category: public.app-category.productivity
+  target:
+    - dmg
+    - zip
+
+linux:
+  icon: build/icon.png
+  category: Office
+  target:
+    - AppImage
+
 win:
+  icon: build/icon.ico
   # 不签名（避免需要符号链接权限的 winCodeSign 工具）
   signAndEditExecutable: false
   target:

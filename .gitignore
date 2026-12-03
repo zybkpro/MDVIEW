@@ -6,6 +6,8 @@ dist-portable/
 release/
 安装包/
 .tmp-pkgs/
+.npm-cache/
+.tools-venv/
 .workbuddy/
 *.log
 .DS_Store

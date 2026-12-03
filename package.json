@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "本地 Markdown 文档查看器",
   "main": "./out/main/index.js",
+  "author": "mdview",
   "scripts": {
     "dev": "electron-vite dev",
     "build": "electron-vite build",
@@ -10,7 +11,9 @@
     "start": "electron-vite preview",
     "pack": "electron-vite build && electron-builder --win",
     "pack:nsis": "electron-vite build && electron-builder --win nsis",
-    "pack:portable": "electron-vite build && electron-builder --win portable"
+    "pack:portable": "electron-vite build && electron-builder --win portable",
+    "dist": "npm run build && electron-builder",
+    "dist:mac": "npm run build && electron-builder --mac"
   },
   "dependencies": {
     "dompurify": "^3.2.3",

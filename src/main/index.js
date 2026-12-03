@@ -192,6 +192,7 @@ function createWindow() {
     frame: false,
     backgroundColor: '#14171e',
     show: false,
+    icon: join(__dirname, '../../build/icon.png'),
     webPreferences: {
       preload: join(__dirname, '../preload/index.js'),
       contextIsolation: true,
